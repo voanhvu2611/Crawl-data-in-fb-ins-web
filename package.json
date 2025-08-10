@@ -1,0 +1,43 @@
+{
+  "name": "mongodb-scraper-case-study",
+  "version": "1.0.0",
+  "description": "MongoDB database design and implementation for web scraper case study",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "import": "node scripts/import.js",
+    "test": "node test-queries.js",
+    "test-api": "node backend/test-api.js",
+    "stats": "node utils/db-manager.js stats",
+    "clear": "node utils/db-manager.js clear",
+    "indexes": "node utils/db-manager.js indexes",
+    "validate": "node utils/db-manager.js validate",
+    "export": "node utils/db-manager.js export",
+    "help": "node utils/db-manager.js help"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "axios": "^1.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.0",
+    "express": "^4.18.2",
+    "fs": "^0.0.1-security",
+    "mongodb": "^6.0.0",
+    "mongoose": "^8.0.0",
+    "path": "^0.12.7",
+    "puppeteer": "^24.14.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "keywords": [
+    "mongodb",
+    "mongoose",
+    "scraper",
+    "database",
+    "case-study"
+  ],
+  "author": "Web Scraper Case Study",
+  "license": "MIT"
+}
